@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- keep in sync with ICON_SHAPES in build.py (PNG icons) -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <rect x="148" y="104" width="216" height="304" rx="30" fill="#fff"/>
+  <g fill="#c7c6ff">
+    <rect x="188" y="184" width="136" height="18" rx="9"/>
+    <rect x="188" y="236" width="136" height="18" rx="9"/>
+    <rect x="188" y="288" width="88" height="18" rx="9"/>
+  </g>
+</svg>
